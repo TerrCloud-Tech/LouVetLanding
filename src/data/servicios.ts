@@ -62,7 +62,7 @@ export const SERVICIOS: readonly Servicio[] = [
     id: 'ecografia',
     nombre: 'Ecografía',
     icono: ScanHeart,
-    resumen: 'Vemos sus órganos por dentro, sin dolor y sin radiación.',
+    resumen: 'Se evalúan los órganos internos; es indoloro.',
     descripcion:
       'La ecografía permite observar los órganos internos de tu mascota sin causarle dolor y sin radiación. Es una de nuestras especialidades: por algo está en nuestro nombre.',
   },

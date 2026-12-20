@@ -53,9 +53,9 @@ function Portada() {
             <span className="text-marca">en la comodidad de tu hogar</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
-            Somos LouVet, diagnóstico y ecografía veterinaria. Consultas y especialidades a
-            domicilio, vacunación, laboratorio clínico, ecografía, radiografía y cirugías. También
-            revisamos caballos y equinos.
+            Somos LouVet, diagnóstico y ecografía veterinaria. Realizamos servicios para perritos,
+            gatitos y caballos, los cuales incluyen: consultas generales y especializadas a
+            domicilio, laboratorio clínico, ecografías, radiografías, entre otros.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
