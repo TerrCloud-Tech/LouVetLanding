@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/*
+ * Colores del logo de LouVet. Generan utilidades como bg-marca o text-marca-oscuro.
+ * - marca: turquesa del logo. Úsalo en adornos, íconos y textos grandes.
+ * - marca-700: turquesa más oscuro, para botones y textos pequeños (contraste 5.6:1 con blanco).
+ * - marca-oscuro: azul marino del logo.
+ */
+@theme {
+  --color-marca: #1693a3;
+  --color-marca-700: #0f7280;
+  --color-marca-oscuro: #133563;
+  --color-marca-suave: #e3f3f5;
+  --color-marca-50: #f3fafb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-white text-slate-700 antialiased;
+}
